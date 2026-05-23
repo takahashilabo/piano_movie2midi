@@ -1,0 +1,32 @@
+# 個人データ（入力ファイル）
+*.mkv
+*.mp4
+*.avi
+*.mov
+a.mid
+
+# スクリプト生成ファイル（再生成可能）
+left.mid
+right.mid
+piano.mid
+*.pdf
+debug*/
+
+# MediaPipe モデル（大容量）
+hand_landmarker.task
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 一時ファイル
+*.musicxml
+*.mscz
+*.mscx
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
